@@ -4,7 +4,9 @@
   <img alt="Muhammad Azaan — Cyber Security, Information Security, and IT" src="./assets/dark.svg" width="100%">
 </picture><div align="center">
   <br>
-  <a href="https://github.com/MAzaan2003"><strong>GitHub Profile</strong></a>
+  <a href="https://www.linkedin.com/in/muhammad-azaan-22aa2930a/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/MAzaan2003"><strong>GitHub</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/MAzaan2003?tab=repositories"><strong>Repositories</strong></a>
 </div>
@@ -29,12 +31,12 @@ Selected work
     <td width="50%" valign="top">
       <h3>CyberRiskSimulator</h3>
       <p>A cybersecurity risk simulation project currently in development.</p>
-      <a href="https://github.com/MAzaan2003">View my GitHub →</a>
+      <a href="https://github.com/MAzaan2003?tab=repositories">Explore my repositories →</a>
     </td>
     <td width="50%" valign="top">
       <h3>Virtual Network Lab</h3>
       <p>A practical lab for exploring networking concepts and virtual network configurations.</p>
-      <a href="https://github.com/MAzaan2003?tab=repositories">View repositories →</a>
+      <a href="https://github.com/MAzaan2003?tab=repositories">Explore my repositories →</a>
     </td>
   </tr>
 </table>Current direction
@@ -43,4 +45,6 @@ I am continuing to develop my technical knowledge through practical labs,
 security projects, and experience in IT and information security.
 <div align="center">
   <sub>Open to learning, collaboration, and opportunities across cyber security and IT.</sub>
+  <br><br>
+  <a href="https://www.linkedin.com/in/muhammad-azaan-22aa2930a/">Connect with me on LinkedIn</a>
 </div>
