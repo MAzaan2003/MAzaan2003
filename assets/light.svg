@@ -1,0 +1,51 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+
+<rect width="1200" height="300" fill="#ffffff"/>
+
+<circle cx="1050" cy="80" r="120" fill="#00aa66" opacity="0.12"/>
+<circle cx="1100" cy="220" r="160" fill="#0088cc" opacity="0.12"/>
+
+<path d="M900 50 L1150 50 L1150 250 L900 250 Z"
+stroke="#00aa66"
+stroke-width="2"
+fill="none"
+opacity="0.5"/>
+
+<text x="70" y="110"
+font-family="monospace"
+font-size="60"
+font-weight="bold"
+fill="#007a4d">
+AZAAN
+</text>
+
+<text x="70" y="160"
+font-family="monospace"
+font-size="28"
+fill="#111111">
+CYBER SECURITY STUDENT
+</text>
+
+<text x="70" y="210"
+font-family="monospace"
+font-size="22"
+fill="#555555">
+Risk Assessment • Threat Simulation • Python Security Tools
+</text>
+
+<text x="70" y="250"
+font-family="monospace"
+font-size="20"
+fill="#0077aa">
+&gt; analysing threats...
+&gt; improving resilience...
+</text>
+
+<text x="930" y="145"
+font-family="monospace"
+font-size="70"
+fill="#007a4d">
+🛡
+</text>
+
+</svg>
