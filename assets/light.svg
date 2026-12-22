@@ -252,9 +252,6 @@
         <text x="545" y="211" mask="url(#type4)">Python &amp; Linux Learner
           <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;.6;.601;.78;.8;1"/>
         </text>
-        <text x="545" y="211" mask="url(#type5)">AI Security Enthusiast
-          <animate attributeName="opacity" dur="20s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;.8;.801;.98;1"/>
-        </text>
       </g>
 
       <rect x="545" y="189" width="9" height="26" rx="1.5" fill="#06B6D4" filter="url(#cyanGlow)">
@@ -269,7 +266,7 @@
         <circle cx="520" cy="258" r="10" fill="#06B6D4" fill-opacity=".1" stroke="#06B6D4" stroke-opacity=".42"/>
         <path d="M520 251a5 5 0 0 0-5 5c0 4 5 9 5 9s5-5 5-9a5 5 0 0 0-5-5zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="#06B6D4"/>
         <text x="540" y="254" fill="#64748B" font-size="9" letter-spacing="1.3">LOCATION</text>
-        <text x="540" y="270" fill="#0F172A" font-size="12.5" font-weight="600"> UK / Remote / Worldwide</text>
+        <text x="540" y="270" fill="#0F172A" font-size="12.5" font-weight="600">UK/Remote/Worldwide</text>
       </g>
 
       <g opacity="0">
@@ -277,8 +274,8 @@
         <animateTransform attributeName="transform" type="translate" from="10 0" to="0 0" dur=".45s" begin="2.45s" fill="freeze"/>
         <circle cx="828" cy="258" r="10" fill="#3B82F6" fill-opacity=".1" stroke="#3B82F6" stroke-opacity=".42"/>
         <path d="M821 255l7-4 7 4-7 4-7-4zm2 3v5c3 2 7 2 10 0v-5l-5 3-5-3z" fill="#3B82F6"/>
-        <text x="848" y="254" fill="#64748B" font-size="9" letter-spacing="1.3">EDUCATION</text>
-        <text x="848" y="270" fill="#0F172A" font-size="12.5" font-weight="600">BSc Cyber Security </text>
+        <text x="848" y="254" fill="#64748B" font-size="9" letter-spacing="1.3">EDUCATIONS</text>
+        <text x="848" y="270" fill="#0F172A" font-size="12.5" font-weight="600">BSc Cyber Security &amp; IT</text>
       </g>
 
       <g opacity="0">
@@ -288,7 +285,7 @@
         <circle cx="520" cy="309" r="5.5" fill="none" stroke="#10B981" stroke-width="1.5"/>
         <circle cx="520" cy="309" r="2" fill="#10B981"/>
         <text x="540" y="305" fill="#64748B" font-size="9" letter-spacing="1.3">CURRENT FOCUS</text>
-        <text x="540" y="321" fill="#0F172A" font-size="12.5" font-weight="600">AI Security • Network Forensics • PCAP Intelligence</text>
+        <text x="540" y="321" fill="#0F172A" font-size="12.5" font-weight="600">SOC Analysis • Network Security • IT Support</text>
       </g>
 
       <g opacity="0">
@@ -306,7 +303,7 @@
         <circle cx="828" cy="360" r="10" fill="#3B82F6" fill-opacity=".1" stroke="#3B82F6" stroke-opacity=".42"/>
         <text x="828" y="364" text-anchor="middle" fill="#3B82F6" font-size="12" font-weight="700">@</text>
         <text x="848" y="356" fill="#64748B" font-size="9" letter-spacing="1.3">EMAIL</text>
-        <text x="848" y="372" fill="#0F172A" font-size="12.5" font-weight="600">Contact via GitHub</text>
+        <text x="848" y="372" fill="#0F172A" font-size="12.5" font-weight="600">MuhammadAzaan3002@gmail.com</text>
       </g>
 
       <g opacity="0">
@@ -315,116 +312,130 @@
         <path d="M627 403 H1110" stroke="#0F172A" stroke-opacity=".07"/>
       </g>
 
-      <!-- Skill pills: local coordinates make SMIL hover scale possible -->
-      <g transform="translate(510 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.75s" fill="freeze"/>
-        <g id="pill-python">
-          <rect width="78" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
-          <text x="39" y="20" text-anchor="middle" fill="#0C4A6E" font-size="11.5" font-weight="650">Python</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-python.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-python.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(598 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.87s" fill="freeze"/>
-        <g id="pill-scapy">
-          <rect width="76" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
-          <text x="38" y="20" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="650">Ubuntu</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-scapy.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-scapy.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(684 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.99s" fill="freeze"/>
-        <g id="pill-tshark">
-          <rect width="84" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
-          <text x="42" y="20" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="650">VirtualBox</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-tshark.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-tshark.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(778 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.11s" fill="freeze"/>
-        <g id="pill-git">
-          <rect width="58" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
-          <text x="29" y="20" text-anchor="middle" fill="#0C4A6E" font-size="11.5" font-weight="650">SQLite</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-git.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-git.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(846 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.23s" fill="freeze"/>
-        <g id="pill-docker">
-          <rect width="82" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
-          <text x="41" y="20" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="650">Windows</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-docker.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-docker.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(938 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.35s" fill="freeze"/>
-        <g id="pill-linux">
-          <rect width="72" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
-          <text x="36" y="20" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="650">Kali Linux</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-linux.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-linux.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(1020 422)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.47s" fill="freeze"/>
-        <g id="pill-sql">
-          <rect width="72" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
-          <text x="36" y="20" text-anchor="middle" fill="#0C4A6E" font-size="11.5" font-weight="650">SQL</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-sql.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-sql.mouseout" fill="freeze"/>
-        </g>
-      </g>
+<!-- Skill pills: 3 rows, 4 pills per row -->
+<!-- Row 1 -->
+<g transform="translate(510 422)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.75s" fill="freeze"/>
+  <g id="pill-python">
+    <rect width="135" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#0C4A6E" font-size="10.5" font-weight="650">Python &amp; SQL</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-python.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-python.mouseout" fill="freeze"/>
+  </g>
+</g>
 
-      <g transform="translate(510 461)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.05s" fill="freeze"/>
-        <g id="pill-net">
-          <rect width="112" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
-          <text x="56" y="20" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="650">Networking</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-net.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-net.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(632 461)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.17s" fill="freeze"/>
-        <g id="pill-df">
-          <rect width="132" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
-          <text x="66" y="20" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="650">Digital Forensics</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-df.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-df.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(774 461)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.29s" fill="freeze"/>
-        <g id="pill-ai">
-          <rect width="92" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
-          <text x="46" y="20" text-anchor="middle" fill="#0C4A6E" font-size="11.5" font-weight="650">AI Agents</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-ai.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-ai.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(876 461)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.41s" fill="freeze"/>
-        <g id="pill-crypto">
-          <rect width="106" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
-          <text x="53" y="20" text-anchor="middle" fill="#1E3A8A" font-size="11.5" font-weight="650">Cryptography</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-crypto.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-crypto.mouseout" fill="freeze"/>
-        </g>
-      </g>
-      <g transform="translate(992 461)" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.53s" fill="freeze"/>
-        <g id="pill-api">
-          <rect width="100" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
-          <text x="50" y="20" text-anchor="middle" fill="#065F46" font-size="11.5" font-weight="650">REST APIs</text>
-          <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-api.mouseover" fill="freeze"/>
-          <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-api.mouseout" fill="freeze"/>
-        </g>
-      </g>
+<g transform="translate(655 422)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.87s" fill="freeze"/>
+  <g id="pill-scapy">
+    <rect width="135" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#1E3A8A" font-size="10.5" font-weight="650">Windows &amp; Linux</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-scapy.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-scapy.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(800 422)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="3.99s" fill="freeze"/>
+  <g id="pill-tshark">
+    <rect width="135" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#065F46" font-size="10.5" font-weight="650">TCP/IP Networking</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-tshark.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-tshark.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(945 422)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.11s" fill="freeze"/>
+  <g id="pill-git">
+    <rect width="135" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#0C4A6E" font-size="10.5" font-weight="650">Active Directory</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-git.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-git.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<!-- Row 2 -->
+<g transform="translate(510 461)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.23s" fill="freeze"/>
+  <g id="pill-docker">
+    <rect width="135" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#1E3A8A" font-size="10.5" font-weight="650">Network Security</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-docker.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-docker.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(655 461)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.35s" fill="freeze"/>
+  <g id="pill-linux">
+    <rect width="135" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#065F46" font-size="10.5" font-weight="650">IT Support</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-linux.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-linux.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(800 461)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.47s" fill="freeze"/>
+  <g id="pill-sql">
+    <rect width="135" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#0C4A6E" font-size="10.5" font-weight="650">HOTSOS</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-sql.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-sql.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(945 461)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.59s" fill="freeze"/>
+  <g id="pill-net">
+    <rect width="135" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#1E3A8A" font-size="10.5" font-weight="650">NET Troubleshooting</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-net.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-net.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<!-- Row 3 -->
+<g transform="translate(510 500)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.71s" fill="freeze"/>
+  <g id="pill-df">
+    <rect width="135" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#065F46" font-size="10.5" font-weight="650">Simphony POS / Opera PMS</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-df.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-df.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(655 500)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.83s" fill="freeze"/>
+  <g id="pill-ai">
+    <rect width="135" height="30" rx="15" fill="#06B6D4" fill-opacity=".075" stroke="#06B6D4" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#0C4A6E" font-size="10.5" font-weight="650">VLAN / WAN Networking</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.06" dur=".16s" begin="pill-ai.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.06" to="1" dur=".18s" begin="pill-ai.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(800 500)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="4.95s" fill="freeze"/>
+  <g id="pill-crypto">
+    <rect width="135" height="30" rx="15" fill="#2563EB" fill-opacity=".075" stroke="#3B82F6" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#1E3A8A" font-size="10.5" font-weight="650">VirtualBox</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-crypto.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-crypto.mouseout" fill="freeze"/>
+  </g>
+</g>
+
+<g transform="translate(945 500)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".35s" begin="5.07s" fill="freeze"/>
+  <g id="pill-api">
+    <rect width="135" height="30" rx="15" fill="#10B981" fill-opacity=".07" stroke="#10B981" stroke-opacity=".42"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#065F46" font-size="10.5" font-weight="650">Encryption / Decryption</text>
+    <animateTransform attributeName="transform" type="scale" from="1" to="1.05" dur=".16s" begin="pill-api.mouseover" fill="freeze"/>
+    <animateTransform attributeName="transform" type="scale" from="1.05" to="1" dur=".18s" begin="pill-api.mouseout" fill="freeze"/>
+  </g>
+</g>
+
 
       <!-- Social row -->
       <g font-family="'SFMono-Regular','Cascadia Code','Consolas',monospace">
